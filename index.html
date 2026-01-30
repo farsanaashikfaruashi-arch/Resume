@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Farsana K S</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f2f2f2;
+        }
+        .resume {
+            width: 800px;
+            margin: 20px auto;
+            background: #fff;
+            padding: 20px;
+        }
+        img {
+            width: 120px;
+            height: 140px;
+            border: 1px solid #000;
+        }
+        a {
+            color: blue;
+            text-decoration: underline;
+            cursor: pointer;
+        }
+        .section {
+            display: none;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+<body>
+<div class="resume">
+    <h1>Farsana K S</h1>
+    <img src="./Assets/my_pic.jpeg" alt="Photo">
+    <p>Email: farsanaashikfaruashi@gmail.com</p>
+    <p>Location: Kodagu - 571253</p>
+<hr>
+    <h2>Objective</h2>
+    <p>Seeking an internship opportunity at your company to apply my knowledge and further develop skills.</p>
+<hr>
+    <h2>Work Experience</h2>
+    <p>Calpo Software Ltd : Data Entry (July 2025, 1 Month)</p>
+<hr>
+    <h2>Academic Details</h2>
+    <ul>
+        <li>BCA (Mysore University) : 2023–Present (89.8%)</li>
+        <li>Pre University : 2022–2023 (84.83%)</li>
+        <li>Secondary School : 2020–2021 (78.08%)</li>
+    </ul>
+<hr>
+    <h2>Skills</h2>
+    <ul>
+        <li>Communication, Teamwork</li>
+        <li>MS Word, PowerPoint</li>
+        <li>Java, Python, R, DBMS</li>
+    </ul>
+<hr>
+    <h2>Certifications</h2>
+    <p>Coursera : Fundamentals of AI (Nov 2025)</p>
+<hr>
+    <p>
+        <a href="#" onclick="showHobbies()">Hobbies</a> |
+        <a href="#" onclick="showContact()">Contact</a>
+    </p>
+    <ul>
+    <div id="hobbies" class="section">
+        <ul>
+            <li>Travelling</li>
+            <li>Solving Puzzles</li>
+        </ul>
+    </div>
+    <div id="contact" class="section">
+        <p>Contact Number: 9535956859</p>
+    </div>
+    </ul>
+<hr>
+    <h2>Languages Known</h2>
+    <ul>
+        <li>English : Read, Write, Speak</li>
+        <li>Kannada : Read, Write, Speak</li>
+        <li>Malayalam : Read, Speak</li>
+    </ul>
+<hr>
+    <h2>Declaration</h2>
+    <p>I hereby declare that the information mentioned above is true and correct to the best of my knowledge and belief.</p>
+    <hr>
+    <p>Date: 24-01-2026<br>
+       Place: Bengaluru</p>
+       <hr>
+    <p><b>Farsana K S</b></p>
+</div>
+<script>
+    function showHobbies() {
+        document.getElementById("hobbies").style.display = "block";
+        document.getElementById("contact").style.display = "none";
+    }
+    function showContact() {
+        document.getElementById("contact").style.display = "block";
+        document.getElementById("hobbies").style.display = "none";
+    }
+</script>
+</body>
+</html>
